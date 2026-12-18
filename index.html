@@ -56,8 +56,8 @@
     justify-content:center;
     padding:36px 24px 60px;
   }
-  /* three 300px frames need about 1012px of width; below that, wrap 2 + 1 */
-  @media (max-width:1011px) { main { max-width:700px; margin:0 auto; } }
+  /* four 300px frames need about 1344px of width; below that, wrap 2 + 2 rather than 3 + 1 */
+  @media (max-width:1343px) { main { max-width:700px; margin:0 auto; } }
   .col { display:flex; flex-direction:column; align-items:center; gap:14px; }
   .col h2 {
     font-size:0.72rem;
@@ -157,7 +157,7 @@
 <body>
 
 <header>
-  <h1>Tempest IR Display Banner — Three Concepts</h1>
+  <h1>Tempest IR Display Banner — Four Concepts</h1>
   <p>300×600 · compare concepts side by side, or preview one live in a sample news-publisher page</p>
   <p class="pitch-note">Independent creative concept. Not affiliated with, endorsed by, or approved by Tempest Therapeutics, Inc.</p>
 </header>
@@ -196,6 +196,14 @@
       <a href="concept-c-dashboard/index.html" target="_blank" rel="noopener">Open standalone ↗</a>
     </div>
 
+    <div class="col">
+      <h2>Concept D — Corporate Site</h2>
+      <span class="tag">tempesttx.com&#x27;s look: white page, light-weight Roboto in Tempest blue, spaced-caps labels, the metallic strip and the wave in a circle.</span>
+      <div class="frame-wrap">
+        <iframe src="concept-d-corporate/index.html" title="Tempest banner — corporate-site concept"></iframe>
+      </div>
+      <a href="concept-d-corporate/index.html" target="_blank" rel="noopener">Open standalone ↗</a>
+    </div>
   </main>
 </section>
 
@@ -208,6 +216,7 @@
     <button type="button" class="concept-btn active" data-concept="a">Concept A — Photo</button>
     <button type="button" class="concept-btn" data-concept="b">Concept B — Editorial</button>
     <button type="button" class="concept-btn" data-concept="c">Concept C — Email Sign-up</button>
+    <button type="button" class="concept-btn" data-concept="d">Concept D — Corporate Site</button>
   </div>
 
   <div class="preview-wrap">
